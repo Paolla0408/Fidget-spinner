@@ -1,0 +1,33 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #e9e9e9;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.spinner {
+    width: 250px;
+    animation: girar 4s ease-out forwards;
+}
+
+@keyframes girar {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    80% {
+        transform: rotate(5000deg);
+    }
+
+    100% {
+        transform: rotate(5200deg);
+    }
+}
